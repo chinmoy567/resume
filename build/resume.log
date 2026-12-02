@@ -358,6 +358,11 @@ LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 9
  (C:\Users\chinmoy\AppData\Local\Programs\MiKTeX\tex/latex/lm\ts1lmr.fd
 File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
+Overfull \hbox (11.0253pt too wide) in paragraph at lines 101--102
+\T1/lmr/m/it/10 Type-Script \T1/lmr/m/n/10 --- Built a tele-op-er-ated res-cue 
+robot with a browser dash-board for live video, gas/temperature/sonar/GPS
+ []
+
 [1
 
 {C:/Users/chinmoy/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/ch
@@ -380,18 +385,18 @@ Package rerunfilecheck Info: Checksums for `resume.out':
 Here is how much of TeX's memory you used:
  9895 strings out of 467871
  152949 string characters out of 5417407
- 588323 words of memory out of 5000000
+ 590323 words of memory out of 5000000
  38693 multiletter control sequences out of 15000+600000
  651107 words of font info for 49 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,5n,79p,435b,440s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,5n,79p,607b,440s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/chinmoy/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.
 pfb><C:/Users/chinmoy/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx1
 2.pfb><C:/Users/chinmoy/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr
 10.pfb><C:/Users/chinmoy/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lm
 r12.pfb><C:/Users/chinmoy/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/l
 mri10.pfb>
-Output written on resume.pdf (1 page, 146942 bytes).
+Output written on resume.pdf (1 page, 152666 bytes).
 PDF statistics:
  58 PDF objects out of 1000 (max. 8388607)
  8 named destinations out of 1000 (max. 500000)
