@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.24)  2 DEC 2026 08:29
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.24)  2 DEC 2026 08:31
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -353,8 +353,8 @@ mkii
 \makeMPintoPDFobject=\count306
 \everyMPtoPDFconversion=\toks22
 )
-LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 9
-3.
+LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 8
+9.
  (C:\Users\chinmoy\AppData\Local\Programs\MiKTeX\tex/latex/lm\ts1lmr.fd
 File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
@@ -391,7 +391,7 @@ pfb><C:/Users/chinmoy/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx1
 10.pfb><C:/Users/chinmoy/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lm
 r12.pfb><C:/Users/chinmoy/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/l
 mri10.pfb>
-Output written on resume.pdf (1 page, 147289 bytes).
+Output written on resume.pdf (1 page, 147295 bytes).
 PDF statistics:
  58 PDF objects out of 1000 (max. 8388607)
  8 named destinations out of 1000 (max. 500000)
