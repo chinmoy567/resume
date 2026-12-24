@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.24)  24 DEC 2026 14:47
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.24)  24 DEC 2026 14:49
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -380,7 +380,7 @@ Package rerunfilecheck Info: Checksums for `resume.out':
 Here is how much of TeX's memory you used:
  9893 strings out of 467871
  152907 string characters out of 5417407
- 591319 words of memory out of 5000000
+ 592319 words of memory out of 5000000
  38692 multiletter control sequences out of 15000+600000
  651107 words of font info for 49 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
@@ -391,7 +391,7 @@ pfb><C:/Users/chinmoy/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx1
 10.pfb><C:/Users/chinmoy/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lm
 r12.pfb><C:/Users/chinmoy/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/l
 mri10.pfb>
-Output written on resume.pdf (1 page, 151724 bytes).
+Output written on resume.pdf (1 page, 151789 bytes).
 PDF statistics:
  57 PDF objects out of 1000 (max. 8388607)
  7 named destinations out of 1000 (max. 500000)
