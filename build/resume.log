@@ -308,14 +308,14 @@ LaTeX Font Info:    ... okay on input line 41.
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
 * modes: 
 * h-part:(L,W,R)=(36.135pt, 525.23788pt, 36.135pt)
-* v-part:(T,H,B)=(36.135pt, 772.77686pt, 36.135pt)
+* v-part:(T,H,B)=(28.90755pt, 787.23175pt, 28.90755pt)
 * \paperwidth=597.50787pt
 * \paperheight=845.04684pt
 * \textwidth=525.23788pt
-* \textheight=772.77686pt
+* \textheight=787.23175pt
 * \oddsidemargin=-36.135pt
 * \evensidemargin=-36.135pt
-* \topmargin=-73.135pt
+* \topmargin=-80.36244pt
 * \headheight=12.0pt
 * \headsep=25.0pt
 * \topskip=10.0pt
@@ -380,7 +380,7 @@ Package rerunfilecheck Info: Checksums for `resume.out':
 Here is how much of TeX's memory you used:
  9893 strings out of 467871
  152907 string characters out of 5417407
- 591293 words of memory out of 5000000
+ 591333 words of memory out of 5000000
  38692 multiletter control sequences out of 15000+600000
  651107 words of font info for 49 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
@@ -391,7 +391,7 @@ pfb><C:/Users/chinmoy/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx1
 10.pfb><C:/Users/chinmoy/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lm
 r12.pfb><C:/Users/chinmoy/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/l
 mri10.pfb>
-Output written on resume.pdf (1 page, 153557 bytes).
+Output written on resume.pdf (1 page, 153410 bytes).
 PDF statistics:
  57 PDF objects out of 1000 (max. 8388607)
  7 named destinations out of 1000 (max. 500000)
